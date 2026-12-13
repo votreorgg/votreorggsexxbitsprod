@@ -64,110 +64,87 @@ VOICE_STYLES = {
     "whisper": {"lang": "ru", "slow": True, "fx": ["telephone", "chorus", "echo"]},
 }
 
+# Стилистика без брейккора: упор на Devi McCallion (с максимально переданным характером),
+# Jane Remover, Black Dresses, Aphex Twin и гипнотик с чистыми/музыкальными басами
 ARTIST_PRESETS = {
     "devi": {
-        "bpm": (122, 152),
-        "drive": 8.5,
-        "crush": 6,
-        "stutter": 0.72,
-        "hypnosis": 0.94,
-        "bass_types": ["fm_growl", "sub_glide", "acid_pulse"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["male groan", "industrial noise", "scream", "weird laugh", "hypnotic drone"],
+        "bpm": (118, 144),
+        "drive": 5.2,
+        "crush": 10,
+        "stutter": 0.45,
+        "hypnosis": 0.96,
+        "bass_types": ["clean_sub", "velvet_glide", "plucked_bass", "warm_sine_sub"],
+        "kick_types": ["soft_boom", "velvet_punch", "hypno_kick"],
+        "web_tags": ["mans orgasm", "male groan", "moan", "gasp", "sigh", "hypnotic drone"],
     },
     "jane": {
-        "bpm": (134, 168),
-        "drive": 8.2,
-        "crush": 6,
-        "stutter": 0.78,
-        "hypnosis": 0.96,
-        "bass_types": ["sub_glide", "acid_pulse", "fm_growl"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["shoegaze", "vocal chop", "moan", "tape hiss", "bitcrush"],
+        "bpm": (128, 158),
+        "drive": 5.5,
+        "crush": 9,
+        "stutter": 0.52,
+        "hypnosis": 0.95,
+        "bass_types": ["velvet_glide", "clean_sub", "plucked_bass"],
+        "kick_types": ["velvet_punch", "soft_boom"],
+        "web_tags": ["mans orgasm", "vocal chop", "moan", "shoegaze", "tape hiss", "sigh"],
     },
     "blackdresses": {
-        "bpm": (112, 144),
-        "drive": 9.5,
-        "crush": 5,
-        "stutter": 0.65,
+        "bpm": (106, 134),
+        "drive": 6.2,
+        "crush": 9,
+        "stutter": 0.40,
         "hypnosis": 0.92,
-        "bass_types": ["fm_growl", "acid_pulse", "sub_glide"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["scream", "metal clang", "dark drone", "gasp", "groan"],
+        "bass_types": ["clean_sub", "warm_sine_sub", "velvet_glide"],
+        "kick_types": ["soft_boom", "hypno_kick"],
+        "web_tags": ["mans orgasm", "male groan", "gasp", "dark drone", "whisper"],
     },
     "aphex": {
-        "bpm": (132, 174),
-        "drive": 8.0,
-        "crush": 7,
-        "stutter": 0.88,
+        "bpm": (120, 156),
+        "drive": 5.0,
+        "crush": 10,
+        "stutter": 0.65,
         "hypnosis": 0.98,
-        "bass_types": ["acid_pulse", "sub_glide", "fm_growl"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["modular synth", "weird laugh", "hypnotic drone", "metallic click", "groan"],
+        "bass_types": ["warm_sine_sub", "velvet_glide", "plucked_bass", "clean_sub"],
+        "kick_types": ["hypno_kick", "velvet_punch"],
+        "web_tags": ["mans orgasm", "weird laugh", "modular synth", "male groan", "hypnotic drone"],
     },
     "ayesha": {
-        "bpm": (126, 150),
-        "drive": 7.4,
-        "crush": 7,
-        "stutter": 0.60,
-        "hypnosis": 0.85,
-        "bass_types": ["sub_glide", "acid_pulse"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["moan", "male groan", "heavy breathing", "gasp", "laughter"],
+        "bpm": (120, 142),
+        "drive": 4.8,
+        "crush": 10,
+        "stutter": 0.35,
+        "hypnosis": 0.88,
+        "bass_types": ["clean_sub", "velvet_glide", "warm_sine_sub"],
+        "kick_types": ["soft_boom", "velvet_punch"],
+        "web_tags": ["mans orgasm", "moan", "male groan", "heavy breathing", "gasp", "sigh"],
     },
     "hypnotic": {
-        "bpm": (104, 138),
-        "drive": 6.4,
-        "crush": 8,
-        "stutter": 0.55,
+        "bpm": (94, 126),
+        "drive": 4.2,
+        "crush": 11,
+        "stutter": 0.30,
         "hypnosis": 1.0,
-        "bass_types": ["sub_glide", "acid_pulse", "fm_growl"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["hypnotic", "male groan", "whisper", "binaural drone", "sigh"],
-    },
-    "breakcore": {
-        "bpm": (152, 186),
-        "drive": 9.4,
-        "crush": 5,
-        "stutter": 0.95,
-        "hypnosis": 0.92,
-        "bass_types": ["acid_pulse", "fm_growl", "sub_glide"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["amen break", "glitch noise", "metallic click", "scream", "modular synth"],
-    },
-    "hyperpop": {
-        "bpm": (136, 172),
-        "drive": 8.6,
-        "crush": 6,
-        "stutter": 0.76,
-        "hypnosis": 0.95,
-        "bass_types": ["sub_glide", "acid_pulse", "fm_growl"],
-        "kick_types": ["idm_punch", "acid_pulse"],
-        "web_tags": ["hyperpop synth", "vocal chop", "glitch", "bell synth", "moan"],
+        "bass_types": ["warm_sine_sub", "clean_sub", "velvet_glide"],
+        "kick_types": ["soft_boom", "hypno_kick"],
+        "web_tags": ["mans orgasm", "hypnotic", "male groan", "whisper", "binaural drone", "sigh"],
     },
 }
 
 ASSOCIATIONS = {
-    "гипноз": {"preset": "hypnotic", "tags": ["hypnotic drone", "whisper", "binaural drone", "deep sigh"]},
-    "сон": {"preset": "hypnotic", "tags": ["heavy breathing", "night ambience", "whisper", "binaural"]},
-    "ужас": {"preset": "breakcore", "tags": ["scream", "gasp", "metal scrape", "groan"]},
-    "истерика": {"preset": "hyperpop", "tags": ["manic laugh", "scream", "crying", "glitch noise"]},
-    "эйфория": {"preset": "hyperpop", "tags": ["shoegaze guitar", "vocal chop", "moan", "ethereal pad"]},
-    "клуб": {"preset": "hyperpop", "tags": ["moan", "groan", "club gasp", "sub drop", "laughter"]},
-    "секс": {"preset": "ayesha", "tags": ["moan", "groan", "heavy breathing", "gasp", "sigh"]},
-    "грязь": {"preset": "breakcore", "tags": ["distortion", "industrial clang", "groan", "static"]},
-    "абсурд": {"preset": "breakcore", "tags": ["weird laugh", "male groan", "moan", "scream", "modular"]},
-    "космос": {"preset": "hypnotic", "tags": ["space drone", "radio static", "whisper", "resonance"]},
-    "ночь": {"preset": "jane", "tags": ["rain", "distant train", "sigh", "tape hiss"]},
-    "брейккор": {"preset": "breakcore", "tags": ["amen break", "glitch noise", "metallic click", "scream"]},
-    "гиперпоп": {"preset": "hyperpop", "tags": ["hyperpop synth", "vocal chop", "glitch", "bell synth"]},
-    "транс": {"preset": "hypnotic", "tags": ["hypnotic drone", "trance arp", "binaural", "ethereal pad"]},
-    "ломка": {"preset": "breakcore", "tags": ["glitch noise", "scream", "industrial clang", "heavy breathing"]},
-    "стекло": {"preset": "hyperpop", "tags": ["metallic click", "bell synth", "glitch", "high pitch"]},
-    "кровь": {"preset": "breakcore", "tags": ["scream", "groan", "distortion", "gasp"]},
-    "осколки": {"preset": "breakcore", "tags": ["metallic click", "glitch noise", "cymbal", "static"]},
-    "кислота": {"preset": "hypnotic", "tags": ["acid synth", "hypnotic drone", "modular synth", "weird laugh"]},
-    "паника": {"preset": "hyperpop", "tags": ["glitch noise", "scream", "gasp", "manic laugh"]},
+    "гипноз": {"preset": "hypnotic", "tags": ["mans orgasm", "hypnotic drone", "whisper", "male groan", "sigh"]},
+    "сон": {"preset": "hypnotic", "tags": ["heavy breathing", "night ambience", "whisper", "sigh", "mans orgasm"]},
+    "ужас": {"preset": "blackdresses", "tags": ["male groan", "gasp", "mans orgasm", "dark drone", "whisper"]},
+    "истерика": {"preset": "devi", "tags": ["mans orgasm", "manic laugh", "gasp", "male groan", "sigh"]},
+    "эйфория": {"preset": "jane", "tags": ["mans orgasm", "moan", "shoegaze guitar", "vocal chop", "ethereal pad"]},
+    "клуб": {"preset": "ayesha", "tags": ["mans orgasm", "moan", "male groan", "club gasp", "laughter"]},
+    "секс": {"preset": "ayesha", "tags": ["mans orgasm", "moan", "male groan", "heavy breathing", "gasp", "sigh"]},
+    "грязь": {"preset": "blackdresses", "tags": ["mans orgasm", "male groan", "gasp", "tape hiss", "dark drone"]},
+    "абсурд": {"preset": "aphex", "tags": ["mans orgasm", "weird laugh", "male groan", "moan", "gasp", "modular"]},
+    "космос": {"preset": "hypnotic", "tags": ["space drone", "whisper", "resonance", "mans orgasm", "sigh"]},
+    "ночь": {"preset": "jane", "tags": ["rain", "distant train", "sigh", "tape hiss", "mans orgasm"]},
+    "нежность": {"preset": "devi", "tags": ["sigh", "whisper", "mans orgasm", "ethereal pad", "moan"]},
+    "тоска": {"preset": "blackdresses", "tags": ["sigh", "male groan", "mans orgasm", "dark drone", "rain"]},
+    "экстаз": {"preset": "devi", "tags": ["mans orgasm", "moan", "male groan", "gasp", "heavy breathing"]},
+    "транс": {"preset": "hypnotic", "tags": ["hypnotic drone", "mans orgasm", "binaural", "ethereal pad"]},
 }
 
 HYPNOTIC_PROGRESSIONS = [
@@ -175,18 +152,19 @@ HYPNOTIC_PROGRESSIONS = [
     [[0, 4, 7, 11, 14], [-3, 0, 4, 7, 11], [-7, -3, 0, 4, 7], [-5, 0, 2, 7, 12]],
     [[0, 7, 10, 14, 17], [-2, 5, 8, 12, 15], [-4, 3, 7, 10, 14], [-5, 2, 5, 11, 14]],
     [[0, 3, 6, 10, 13], [1, 4, 7, 11, 14], [6, 9, 12, 16, 19], [5, 8, 11, 15, 18]],
+    [[0, 2, 7, 9, 14], [4, 7, 11, 14, 18], [2, 5, 9, 12, 16], [7, 11, 14, 17, 21]],
 ]
 
 ABSURD_POOL = [
+    "mans orgasm",
     "male groan",
     "moan",
     "heavy breathing",
     "weird laugh",
     "gasp",
-    "scream",
+    "sigh",
     "hypnotic drone",
     "whispering",
-    "modular synth",
 ]
 
 
@@ -217,11 +195,12 @@ def get_user_cfg(user_id: int) -> dict:
         "selected": cfg.get("selected", []),
         "active_tag": cfg.get("active_tag", 1),
         "tag_fx": cfg.get("tag_fx", ["radio", "echo", "pitchup"]),
-        "bass_db": float(cfg.get("bass_db", 2.0)),
-        "chaos": float(cfg.get("chaos", 1.25)),
+        "bass_db": float(cfg.get("bass_db", 1.5)),
+        "chaos": float(cfg.get("chaos", 1.15)),
         "studio_active": bool(cfg.get("studio_active", False)),
         "studio_notes": cfg.get("studio_notes", []),
         "studio_net_queries": cfg.get("studio_net_queries", []),
+        "assoc_library": cfg.get("assoc_library", []),  # [{"assoc": ..., "query": ..., "file": ...}]
         "awaiting_meta": bool(cfg.get("awaiting_meta", False)),
         "last_meta": cfg.get("last_meta", {"title": None, "artist": None}),
     }
@@ -259,6 +238,19 @@ def get_user_cover_path(user_id: int) -> Path | None:
 
 def list_user_samples(user_id: int) -> list[Path]:
     return sorted([p for p in get_user_dir(user_id).iterdir() if p.is_file()])
+
+
+def list_other_users_samples(user_id: int) -> list[Path]:
+    """Собирает семплы других пользователей из папки user_samples для взаимного обогащения звучания."""
+    others: list[Path] = []
+    if not USER_SAMPLES_ROOT.exists():
+        return others
+    for udir in USER_SAMPLES_ROOT.iterdir():
+        if udir.is_dir() and udir.name != str(user_id):
+            for p in udir.iterdir():
+                if p.is_file():
+                    others.append(p)
+    return others
 
 
 def list_user_voicetags(user_id: int) -> list[Path]:
@@ -357,7 +349,7 @@ def learn_from_all_refs() -> dict:
                     for i in range(1, len(frames) - 1)
                     if frames[i] > frames[i - 1] and frames[i] > frames[i + 1] and frames[i] > np.mean(frames) * 1.25
                 )
-                est_bpm = int(np.clip((peaks / 10.0) * 60.0, 92, 180))
+                est_bpm = int(np.clip((peaks / 10.0) * 60.0, 92, 165))
                 bpms.append(est_bpm)
                 sub_scores.append(low_e / (high_e + 1e-7))
                 aggr_scores.append(crest)
@@ -366,9 +358,9 @@ def learn_from_all_refs() -> dict:
 
     profile = {
         "count": len(refs),
-        "avg_bpm": int(np.mean(bpms)) if bpms else 142,
+        "avg_bpm": int(np.mean(bpms)) if bpms else 128,
         "sub_heavy": bool(np.mean(sub_scores) > 2.2) if sub_scores else True,
-        "aggressive": bool(np.mean(aggr_scores) > 4.6) if aggr_scores else True,
+        "aggressive": bool(np.mean(aggr_scores) > 4.6) if aggr_scores else False,
     }
     save_json_file(REF_PROFILE_FILE, profile)
     return profile
@@ -383,7 +375,7 @@ def synth_varied_bass(
     bass_gain: float,
     seed_salt: int,
 ) -> np.ndarray:
-    """Агрессивный брейккор/гиперпоп бас: резкие глиссы, FM-рык, пульсирующий эсид и саб-пробитие."""
+    """Базовый чистый/бархатный бас без пердящего дисторшна: clean_sub, velvet_glide, plucked_bass, warm_sine_sub."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     out = np.zeros(total, dtype=np.float64)
@@ -404,21 +396,21 @@ def synth_varied_bass(
         f_start = midi_to_hz(root_midi - 12 + chord[0])
         f_end = midi_to_hz(root_midi - 12 + next_chord[0])
 
-        if bass_type == "sub_glide":
-            glide_env = 1.0 / (1.0 + np.exp(-18.0 * (t / max(0.1, n / SAMPLE_RATE) - 0.65)))
+        if bass_type == "clean_sub":
+            # Чистый глубокий синус + мягкая огибающая
+            env = np.minimum(1.0, t / 0.02) * np.exp(-t * float(rng.uniform(0.6, 1.5)))
+            sig = np.sin(2 * np.pi * f_start * t) * 0.9 + np.sin(2 * np.pi * f_start * 2.0 * t) * 0.1
+            sig = lowpass(sig * env, 24)
+        elif bass_type == "velvet_glide":
+            # Мягкое скольжение между нотами аккорда в стиле Devi / Jane
+            glide_env = 1.0 / (1.0 + np.exp(-10.0 * (t / max(0.1, n / SAMPLE_RATE) - 0.65)))
             freq = f_start + (f_end - f_start) * glide_env
             phase = 2 * np.pi * np.cumsum(freq) / SAMPLE_RATE
-            sig = np.sin(phase) * 0.65 + np.tanh(np.sin(phase * 2.0) * 3.2) * 0.45
-            sig = lowpass(sig, int(rng.integers(10, 22)))
-        elif bass_type == "fm_growl":
-            mod_ratio = float(rng.choice([1.5, 2.0, 3.0, 4.0]))
-            mod_depth = float(rng.uniform(4.0, 9.5)) * (0.35 + 0.65 * np.abs(np.sin(2 * np.pi * float(rng.uniform(0.8, 2.5)) * t)))
-            mod = np.sin(2 * np.pi * f_start * mod_ratio * t) * mod_depth
-            carrier = np.sin(2 * np.pi * f_start * t + mod)
-            sig = np.tanh(carrier * 3.4)
-            sig = lowpass(highpass(sig, 2), int(rng.integers(8, 18)))
-        else:  # acid_pulse
-            steps = 16
+            sig = np.sin(phase) * 0.85 + np.sin(phase * 1.5) * 0.15
+            sig = lowpass(sig, 22)
+        elif bass_type == "plucked_bass":
+            # Мягкие пульсирующие ноты без резкого скрежета
+            steps = int(rng.choice([4, 6, 8]))
             step_n = max(1, n // steps)
             sig = np.zeros(n, dtype=np.float64)
             for st in range(steps):
@@ -426,14 +418,17 @@ def synth_varied_bass(
                 ee = min(n, ss + step_n)
                 tn = np.linspace(0, (ee - ss) / SAMPLE_RATE, ee - ss, endpoint=False)
                 note = chord[st % len(chord)]
-                fn = midi_to_hz(root_midi - 12 + note + (12 if st % 4 == 3 else 0))
-                saw = 2.0 * (tn * fn - np.floor(0.5 + tn * fn))
-                env = np.exp(-tn * float(rng.uniform(8.0, 18.0)))
-                win_lp = max(3, int(22 - 15 * abs(np.sin(st * 0.7))))
-                sig[ss:ee] = lowpass(saw * env, win_lp)
-            sig = np.tanh(sig * 3.0)
+                fn = midi_to_hz(root_midi - 12 + note)
+                tone = np.sin(2 * np.pi * fn * tn) * 0.8 + np.sin(2 * np.pi * fn * 2.0 * tn) * 0.2
+                env = np.exp(-tn * float(rng.uniform(5.0, 10.0)))
+                sig[ss:ee] = lowpass(tone * env, 18)
+        else:  # warm_sine_sub
+            # Тёплый гипнотический саб с медленным дыханием
+            breath = 0.75 + 0.25 * np.sin(2 * np.pi * float(rng.uniform(0.25, 0.7)) * t)
+            sig = np.sin(2 * np.pi * f_start * t) * breath
+            sig = lowpass(sig, 28)
 
-        out[s:e] = sig * bass_gain
+        out[s:e] = np.clip(sig * (bass_gain * 0.72), -0.95, 0.95)
 
     return out
 
@@ -447,35 +442,38 @@ def make_varied_kick_hit(
     seed_salt: int,
     custom_src: Path | None = None,
 ) -> np.ndarray:
-    """Резкие брейккор/IDM-бочки с хлестким панчем, перегрузом и опциональным семплом."""
+    """Мягкие/глубокие базовые бочки (soft_boom, velvet_punch, hypno_kick) без пердящего перегруза."""
     rng = np.random.default_rng(seed_salt)
     t = np.linspace(0, length_samples / SAMPLE_RATE, length_samples, endpoint=False)
 
-    if kick_type == "idm_punch":
-        f_hi = float(rng.uniform(210, 340))
-        sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * float(rng.uniform(42, 68)))
+    if kick_type == "velvet_punch":
+        f_hi = float(rng.uniform(135, 195))
+        sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * 32.0)
         phase = 2 * np.pi * np.cumsum(sweep) / SAMPLE_RATE
-        body = np.tanh(np.sin(phase) * (drive * 0.85)) * np.exp(-t * float(rng.uniform(7.5, 13.0)))
-        click = highpass(rng.uniform(-1, 1, size=length_samples), 3) * np.exp(-t * 95.0) * 0.35
-        kick = body + click
-    else:  # acid_pulse
-        f_hi = float(rng.uniform(160, 260))
-        sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * 34.0)
+        kick = lowpass(np.sin(phase) * np.exp(-t * 6.5), 18)
+    elif kick_type == "hypno_kick":
+        f_hi = float(rng.uniform(110, 165))
+        sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * 24.0)
         phase = 2 * np.pi * np.cumsum(sweep) / SAMPLE_RATE
-        kick = lowpass(np.tanh(np.sin(phase) * (drive * 0.95)) * np.exp(-t * 6.5), 12)
+        kick = lowpass(np.sin(phase) * np.exp(-t * 5.0), 22)
+    else:  # soft_boom
+        f_hi = float(rng.uniform(95, 140))
+        sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * 18.0)
+        phase = 2 * np.pi * np.cumsum(sweep) / SAMPLE_RATE
+        kick = lowpass(np.sin(phase) * np.exp(-t * 3.8), 26)
 
-    if custom_src is not None and custom_src.exists() and rng.random() < 0.55:
+    if custom_src is not None and custom_src.exists() and rng.random() < 0.45:
         try:
             sig = load_wav_mono(custom_src)
             if len(sig) > 500:
                 start_i = int(rng.integers(0, max(1, len(sig) - SAMPLE_RATE // 4)))
                 piece = sig[start_i : start_i + SAMPLE_RATE // 4]
                 interp = np.interp(np.linspace(0, 1, length_samples), np.linspace(0, 1, len(piece)), piece)
-                kick = kick * 0.78 + lowpass(interp, 8) * np.exp(-t * 16.0) * 0.55
+                kick = kick * 0.85 + lowpass(interp, 14) * np.exp(-t * 12.0) * 0.35
         except Exception:
             pass
 
-    return np.tanh(kick * bass_gain)
+    return np.clip(kick * (bass_gain * 0.78), -0.95, 0.95)
 
 
 def synth_hypnotic_melody_and_pad(
@@ -487,13 +485,13 @@ def synth_hypnotic_melody_and_pad(
     energy: float,
     seed_salt: int,
 ) -> np.ndarray:
-    """Гипнотический гиперпоп/транс арпеджио-мотив + пульсирующий пэд с модуляцией."""
+    """Гипнотическая мелодия + тёплый пэд с плавными переливами в духе Devi McCallion / Jane Remover."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     out = np.zeros(total, dtype=np.float64)
     bar_sec = (60.0 / bpm) * 4.0
     bar_samples = max(1, int(SAMPLE_RATE * bar_sec))
-    motif_steps = [0, 3, 2, 4, 1, 4, 2, 3]
+    motif_steps = list(rng.choice([0, 1, 2, 3, 4], size=8))
     num_bars = int(np.ceil(duration / bar_sec))
 
     for b in range(num_bars):
@@ -505,14 +503,14 @@ def synth_hypnotic_melody_and_pad(
         t = np.linspace(0, n / SAMPLE_RATE, n, endpoint=False)
         chord = prog[b % len(prog)]
 
-        fade = np.minimum(1.0, t / 0.15) * np.minimum(1.0, (n / SAMPLE_RATE - t) / 0.15 + 0.05)
+        fade = np.minimum(1.0, t / 0.25) * np.minimum(1.0, (n / SAMPLE_RATE - t) / 0.25 + 0.05)
         pad = np.zeros(n, dtype=np.float64)
         for idx, interval in enumerate(chord):
             f = midi_to_hz(root_midi + interval)
-            lfo = 0.5 + 0.5 * np.sin(2 * np.pi * (0.28 + 0.09 * idx) * t + idx * 1.1)
-            detune = 1.0 + 0.008 * np.sin(2 * np.pi * 3.2 * t + idx)
-            pad += (np.sin(2 * np.pi * f * t) * 0.65 + np.sin(2 * np.pi * f * detune * t) * 0.45) * lfo
-        pad = lowpass(pad / max(1, len(chord)), 16) * fade
+            lfo = 0.55 + 0.45 * np.sin(2 * np.pi * (0.18 + 0.06 * idx) * t + idx * 0.9)
+            detune = 1.0 + 0.005 * np.sin(2 * np.pi * 4.2 * t + idx)
+            pad += (np.sin(2 * np.pi * f * t) * 0.7 + np.sin(2 * np.pi * f * detune * t) * 0.35) * lfo
+        pad = lowpass(pad / max(1, len(chord)), 20) * fade
 
         sub_n = max(1, n // len(motif_steps))
         mel = np.zeros(n, dtype=np.float64)
@@ -522,20 +520,20 @@ def synth_hypnotic_melody_and_pad(
             if ms >= n:
                 break
             tm = np.linspace(0, (me - ms) / SAMPLE_RATE, me - ms, endpoint=False)
-            note_semi = chord[m_idx % len(chord)] + (12 if st_idx % 2 == 1 else 0)
+            note_semi = chord[int(m_idx) % len(chord)] + (12 if st_idx % 2 == 1 else 0)
             freq = midi_to_hz(root_midi + note_semi)
-            vib = 1.0 + 0.006 * np.sin(2 * np.pi * 6.0 * tm)
-            lead = np.sin(2 * np.pi * freq * vib * tm) * 0.65 + np.tanh(np.sin(2 * np.pi * freq * 2.0 * tm) * 2.4) * 0.35
-            env = np.exp(-tm * float(rng.uniform(4.5, 9.5)))
-            mel[ms:me] = lead * env
+            vib = 1.0 + 0.004 * np.sin(2 * np.pi * 5.2 * tm)
+            tone = np.sin(2 * np.pi * freq * vib * tm) * 0.75 + np.sin(2 * np.pi * freq * 1.5 * tm) * 0.25
+            env = np.exp(-tm * float(rng.uniform(3.5, 7.5)))
+            mel[ms:me] = tone * env
 
-        mel = lowpass(mel, int(rng.integers(9, 18))) * (0.42 + 0.55 * energy) * hypnosis
-        out[s:e] = pad * 0.65 + mel * 0.8
+        mel = lowpass(mel, int(rng.integers(12, 22))) * (0.38 + 0.45 * energy) * hypnosis
+        out[s:e] = pad * 0.72 + mel * 0.68
 
     beat_sec = (60.0 / bpm) * 1.0
     t_all = np.linspace(0, duration, total, endpoint=False)
     phase = (t_all % beat_sec) / beat_sec
-    sidechain = 0.25 + 0.75 * np.clip(phase * 2.2, 0.0, 1.0) ** 1.3
+    sidechain = 0.35 + 0.65 * np.clip(phase * 2.0, 0.0, 1.0) ** 1.25
     return out * sidechain
 
 
@@ -555,7 +553,7 @@ def synth_section_drums(
     seed_salt: int,
     custom_kick_src: Path | None = None,
 ) -> np.ndarray:
-    """Рваный брейккор / гиперпоп драм-движок с резкими снейрами, полиритмами и взрывными сбивками."""
+    """Секция ударных и чистого/бархатного баса с вариативными паттернами без брейккора и без пердежа."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     bass_part = synth_varied_bass(duration, root_midi, prog, bpm, bass_type, bass_gain, seed_salt + 11)
@@ -569,15 +567,15 @@ def synth_section_drums(
     bar_steps = 16
 
     kick_grids = [
-        [1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1],
-        [1, 0, 1, 0, 0, 1, 0, 1, 1, 0, 0, 0, 1, 0, 1, 1],
-        [1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 1, 0, 1],
-        [1, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 1, 0],
+        [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+        [1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0],
+        [1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0],
+        [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0],
     ]
     snare_grids = [
-        [0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 1, 1],
-        [0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 1, 1],
-        [0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 1],
+        [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+        [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1],
+        [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0],
     ]
     k_grid = kick_grids[int(rng.integers(0, len(kick_grids)))]
     s_grid = snare_grids[int(rng.integers(0, len(snare_grids)))]
@@ -592,62 +590,50 @@ def synth_section_drums(
         chord = prog[bar_idx % len(prog)]
 
         hit_k = bool(k_grid[step_in_bar])
-        if rng.random() < min(0.45, 0.14 * chaos * energy):
+        if rng.random() < min(0.25, 0.08 * chaos * energy):
             hit_k = not hit_k
 
         if hit_k:
-            k_len = min(total - s, step_n * int(rng.choice([1, 2, 3])))
+            k_len = min(total - s, step_n * int(rng.choice([2, 3, 4])))
             f_sub = midi_to_hz(root_midi - 12 + chord[0])
             khit = make_varied_kick_hit(
                 kick_type, k_len, f_sub, drive, bass_gain, seed_salt + i, custom_src=custom_kick_src
             )
-            drums[s : s + k_len] += khit * (0.78 + 0.35 * energy)
+            drums[s : s + k_len] += khit * (0.72 + 0.25 * energy)
 
-        if energy > 0.3 and (s_grid[step_in_bar] or (chaos > 1.2 and rng.random() < 0.22 * energy)):
-            s_len = min(total - s, step_n * int(rng.choice([1, 2])))
+        if energy > 0.35 and s_grid[step_in_bar]:
+            s_len = min(total - s, step_n * 2)
             ts = np.linspace(0, s_len / SAMPLE_RATE, s_len, endpoint=False)
-            body = np.sin(2 * np.pi * float(rng.uniform(170, 320)) * ts) * np.exp(-ts * 18.0)
-            crackle = lowpass(highpass(rng.uniform(-1, 1, size=s_len), 3), 2) * np.exp(-ts * 12.0)
-            snare = np.tanh((body * 0.6 + crackle * 1.1) * (drive * 0.95))
-            drums[s : s + s_len] += snare * (0.68 + 0.3 * energy)
+            body = np.sin(2 * np.pi * float(rng.uniform(150, 220)) * ts) * np.exp(-ts * 16.0)
+            soft_n = lowpass(highpass(rng.uniform(-0.6, 0.6, size=s_len), 6), 8) * np.exp(-ts * 14.0)
+            snare = body * 0.7 + soft_n * 0.35
+            drums[s : s + s_len] += snare * (0.45 + 0.2 * energy)
 
-        if energy > 0.45 and rng.random() < 0.78:
-            h_len = min(total - s, max(1, step_n // int(rng.choice([1, 2]))))
+        if energy > 0.45 and i % 2 == 0 and rng.random() < 0.65:
+            h_len = min(total - s, step_n)
             th = np.linspace(0, h_len / SAMPLE_RATE, h_len, endpoint=False)
-            hat = lowpass(highpass(rng.uniform(-1, 1, size=h_len), 3), 4) * np.exp(-th * 42.0)
-            drums[s : s + h_len] += hat * 0.22 * energy
+            hat = lowpass(highpass(rng.uniform(-0.5, 0.5, size=h_len), 5), 7) * np.exp(-th * 38.0)
+            drums[s : s + h_len] += hat * 0.14 * energy
 
-        # Агрессивные брейккор/афекс сбивки и реверс-глитчи
-        if energy > 0.55 and i > 3 and (step_in_bar >= 10 or rng.random() < 0.28 * chaos) and rng.random() < min(0.98, stutter * chaos):
-            prev = drums[max(0, s - step_n * 2) : s]
-            if len(prev) > 12:
-                div = int(rng.choice([2, 3, 4, 6]))
-                grain = prev[: max(4, len(prev) // div)]
-                if rng.random() < 0.55:
-                    grain = grain[::-1]
-                fill = np.tile(grain, div + 1)[: min(total - s, step_n * int(rng.choice([1, 2])))]
-                drums[s : s + len(fill)] = np.tanh(fill * 1.65)
-
-    mix_sec = drums * (0.95 if energy > 0.3 else 0.45) + bass_part * (0.65 + 0.45 * energy)
-    mix_sec = np.tanh(mix_sec * (drive * (0.42 + 0.25 * energy)))
-    levels = max(2, 2 ** crush)
-    return np.round(mix_sec * levels) / levels
+    # Мягкое сведение без жёсткого clipping/пердежа
+    mix_sec = drums * (0.82 if energy > 0.3 else 0.4) + bass_part * (0.72 + 0.28 * energy)
+    return np.clip(mix_sec, -0.92, 0.92)
 
 
 def make_explosion_burst(duration: float, seed_salt: int) -> np.ndarray:
-    """Абсурдный саунд-взрыв: сверхплотный шум, питч-дроп, металлический звон и перегруз."""
+    """Абсурдный саунд-взрыв (не в стиле ИИ, а сырой студийный взрыв + реверс-накат)."""
     rng = np.random.default_rng(seed_salt)
     total = max(1, int(SAMPLE_RATE * duration))
     t = np.linspace(0, duration, total, endpoint=False)
-    noise = rng.uniform(-1.0, 1.0, size=total)
-    metal = np.sin(2 * np.pi * (420.0 * np.exp(-t * 5.0) + 60.0) * t + np.sin(2 * np.pi * 190.0 * t) * 8.0)
-    sub_boom = np.sin(2 * np.pi * (140.0 * np.exp(-t * 7.5) + 38.0) * t)
-    env = np.exp(-t * 4.2)
-    raw_boom = (noise * 0.75 + metal * 0.65 + sub_boom * 0.9) * env
-    return np.tanh(raw_boom * 3.8)
+    noise = lowpass(rng.uniform(-1.0, 1.0, size=total), 4)
+    sub_boom = np.sin(2 * np.pi * (120.0 * np.exp(-t * 6.0) + 42.0) * t)
+    bell = np.sin(2 * np.pi * 530.0 * t) * np.exp(-t * 8.0)
+    env = np.exp(-t * 3.6)
+    raw_boom = (noise * 0.75 + sub_boom * 0.85 + bell * 0.35) * env
+    return np.clip(raw_boom * 1.4, -0.95, 0.95)
 
 
-async def search_web_audio_links(query: str, limit: int = 8) -> list[str]:
+async def search_web_audio_links(query: str, limit: int = 10) -> list[str]:
     q = quote(query)
     pages = [
         f"https://freesound.org/search/?q={q}",
@@ -680,7 +666,7 @@ async def search_web_audio_links(query: str, limit: int = 8) -> list[str]:
 
 
 async def scrape_web_audio(query: str, dest_path: Path) -> bool:
-    links = await search_web_audio_links(query, limit=7)
+    links = await search_web_audio_links(query, limit=8)
     if not links:
         return False
     try:
@@ -774,7 +760,6 @@ def parse_prompt_directives(raw_text: str) -> tuple[list[str], list[str], list[s
 
 
 def expand_presets_and_queries(tags: list[str]) -> tuple[list[str], list[str]]:
-    """Ассоциативно подбирает стили (брейккор, гиперпоп, гипнотик, деви, джейн, блэкдресс, афекс) и звуки."""
     presets: list[str] = []
     web_q: list[str] = []
     for t in tags:
@@ -814,8 +799,74 @@ def safe_concat_wavs(section_wavs: list[Path], out_wav: Path) -> None:
         else:
             arrays.append(arr)
 
-    full = np.concatenate(arrays) if arrays else np.zeros(SAMPLE_RATE * 65, dtype=np.float64)
+    full = np.concatenate(arrays) if arrays else np.zeros(SAMPLE_RATE * 70, dtype=np.float64)
     save_wav(out_wav, full)
+
+
+async def collect_all_sources_for_user(
+    user_id: int,
+    matched_presets: list[str],
+    assoc_queries: list[str],
+    explicit_net: list[str],
+    urls: list[str],
+    tdir: Path,
+    rng: np.random.Generator,
+) -> tuple[list[Path], list[str]]:
+    """Собирает свои семплы, чужие семплы, сохранённые ассоциативные звуки и свежие из сети (включая mans orgasm)."""
+    cfg = get_user_cfg(user_id)
+    user_files = list_user_samples(user_id)
+    selected_idx = cfg["selected"]
+    chosen_user_samples: list[Path] = []
+    if selected_idx:
+        for idx in selected_idx:
+            if 1 <= idx <= len(user_files):
+                chosen_user_samples.append(user_files[idx - 1])
+    elif user_files:
+        k_pick = min(len(user_files), int(rng.integers(1, min(5, len(user_files) + 1))))
+        chosen_user_samples = [user_files[i] for i in rng.choice(len(user_files), size=k_pick, replace=False)]
+
+    # Чужие семплы других пользователей для частого и разнообразного использования
+    other_files = list_other_users_samples(user_id)
+    chosen_other_samples: list[Path] = []
+    if other_files:
+        k_other = min(len(other_files), int(rng.integers(1, min(4, len(other_files) + 1))))
+        chosen_other_samples = [other_files[i] for i in rng.choice(len(other_files), size=k_other, replace=False)]
+
+    # Сохранённые в ассоциативной библиотеке звуки
+    assoc_saved_paths: list[Path] = []
+    for item in cfg.get("assoc_library", []):
+        fp = Path(item.get("file", ""))
+        if fp.exists():
+            assoc_saved_paths.append(fp)
+
+    raw_sources: list[Path] = list(chosen_user_samples) + list(chosen_other_samples) + list(assoc_saved_paths)
+    for i, u in enumerate(urls[:2]):
+        up = tdir / f"url_{i}.bin"
+        if await download_url(u, up):
+            raw_sources.append(up)
+
+    net_queries_all = list(dict.fromkeys(explicit_net + cfg["studio_net_queries"]))
+    preset_tags: list[str] = []
+    for m in matched_presets:
+        preset_tags.extend(ARTIST_PRESETS[m]["web_tags"])
+
+    # Всегда добавляем "mans orgasm" и "male groan" в пул сетевых поисков
+    base_pool = net_queries_all if net_queries_all else (assoc_queries + preset_tags + ["mans orgasm", "male groan"] + ABSURD_POOL)
+    queries_used: list[str] = []
+    for w_idx in range(3):
+        q_pick = "mans orgasm" if w_idx == 0 else str(rng.choice(base_pool))
+        wf = tdir / f"web_{w_idx}.bin"
+        if await scrape_web_audio(q_pick, wf):
+            raw_sources.append(wf)
+            queries_used.append(q_pick)
+
+    all_sources: list[Path] = []
+    for s_i, raw_s in enumerate(raw_sources[:12]):
+        norm_s = tdir / f"norm_src_{s_i}.wav"
+        if await asyncio.to_thread(normalize_to_mono_wav, raw_s, norm_s, 6.0):
+            all_sources.append(norm_s)
+
+    return all_sources, queries_used
 
 
 async def build_composition(
@@ -823,10 +874,11 @@ async def build_composition(
     raw_prompt: str,
     out_path: Path,
     as_voice: bool,
-    full_song_mode: bool = False,
+    full_song_mode: bool = True,
     meta_title: str | None = None,
     meta_artist: str | None = None,
     cover_path: Path | None = None,
+    snippet_mode: bool = False,
 ) -> str:
     cfg = get_user_cfg(user_id)
     combined_text = raw_prompt
@@ -836,7 +888,7 @@ async def build_composition(
     tags, explicit_net, urls, ov = parse_prompt_directives(combined_text)
     matched_presets, assoc_queries = expand_presets_and_queries(tags)
     if not matched_presets:
-        matched_presets = ["breakcore", "hyperpop", "hypnotic"]
+        matched_presets = random.sample(["devi", "jane", "blackdresses", "aphex", "hypnotic"], k=2)
 
     track_seed = random.randint(100_000, 999_999_999)
     rng = np.random.default_rng(track_seed)
@@ -853,17 +905,15 @@ async def build_composition(
         if ref_profile.get("avg_bpm"):
             base_bpm = int(0.65 * base_bpm + 0.35 * int(ref_profile["avg_bpm"]))
         if "bpm" in ov:
-            base_bpm = int(np.clip(ov["bpm"], 80, 210))
+            base_bpm = int(np.clip(ov["bpm"], 80, 175))
 
         bass_db = float(ov.get("bass_db", cfg["bass_db"]))
-        bass_gain = float(np.clip(10.0 ** (bass_db / 20.0), 0.3, 3.5))
-        chaos = float(np.clip(cfg["chaos"] + float(ov.get("chaos_delta", 0.0)), 0.5, 2.8))
+        bass_gain = float(np.clip(10.0 ** (bass_db / 20.0), 0.3, 2.6))
+        chaos = float(np.clip(cfg["chaos"] + float(ov.get("chaos_delta", 0.0)), 0.4, 2.5))
 
-        drive = float(np.mean([ARTIST_PRESETS[m]["drive"] for m in matched_presets])) + 0.8
-        if ref_profile.get("aggressive"):
-            drive = min(11.0, drive + 0.6)
+        drive = float(np.mean([ARTIST_PRESETS[m]["drive"] for m in matched_presets]))
         crush = int(np.mean([ARTIST_PRESETS[m]["crush"] for m in matched_presets]))
-        stutter = min(1.0, float(np.mean([ARTIST_PRESETS[m]["stutter"] for m in matched_presets])) + 0.15)
+        stutter = float(np.mean([ARTIST_PRESETS[m]["stutter"] for m in matched_presets]))
         hypnosis = float(np.mean([ARTIST_PRESETS[m]["hypnosis"] for m in matched_presets]))
 
         bass_pool: list[str] = []
@@ -881,165 +931,141 @@ async def build_composition(
         prog_main = HYPNOTIC_PROGRESSIONS[int(rng.integers(0, len(HYPNOTIC_PROGRESSIONS)))]
         prog_alt = HYPNOTIC_PROGRESSIONS[int(rng.integers(0, len(HYPNOTIC_PROGRESSIONS)))]
 
-        user_files = list_user_samples(user_id)
-        selected_idx = cfg["selected"]
-        chosen_user_samples: list[Path] = []
-        if selected_idx:
-            for idx in selected_idx:
-                if 1 <= idx <= len(user_files):
-                    chosen_user_samples.append(user_files[idx - 1])
-        elif user_files:
-            k_pick = min(len(user_files), int(rng.integers(1, 4)))
-            chosen_user_samples = [user_files[i] for i in rng.choice(len(user_files), size=k_pick, replace=False)]
-
-        raw_sources: list[Path] = []
-        for i, u in enumerate(urls[:2]):
-            up = tdir / f"url_{i}.bin"
-            if await download_url(u, up):
-                raw_sources.append(up)
-
-        net_queries_all = list(dict.fromkeys(explicit_net + cfg["studio_net_queries"]))
-        preset_tags: list[str] = []
-        for m in matched_presets:
-            preset_tags.extend(ARTIST_PRESETS[m]["web_tags"])
-        search_pool = net_queries_all if net_queries_all else (assoc_queries if assoc_queries else (preset_tags + ABSURD_POOL))
-
-        queries_used: list[str] = []
-        for w_idx in range(2):
-            q_pick = str(rng.choice(search_pool))
-            wf = tdir / f"web_{w_idx}.bin"
-            if await scrape_web_audio(q_pick, wf):
-                raw_sources.append(wf)
-                queries_used.append(q_pick)
-
-        all_sources: list[Path] = []
-        for s_i, raw_s in enumerate(chosen_user_samples + raw_sources):
-            norm_s = tdir / f"norm_src_{s_i}.wav"
-            if await asyncio.to_thread(normalize_to_mono_wav, raw_s, norm_s, 6.0):
-                all_sources.append(norm_s)
-
+        all_sources, queries_used = await collect_all_sources_for_user(
+            user_id, matched_presets, assoc_queries, explicit_net, urls, tdir, rng
+        )
         custom_kick_src: Path | None = all_sources[0] if all_sources else None
 
-        target_total = float(rng.uniform(65.0, 115.0))
-        weights = [0.14, 0.14, 0.25, 0.15, 0.22, 0.10]
-        sections = [
-            ("intro", max(9.0, target_total * weights[0]), 0.22, prog_main, bass_type_1, kick_type_1),
-            ("build", max(9.0, target_total * weights[1]), 0.58, prog_main, bass_type_1, kick_type_1),
-            ("drop1", max(15.0, target_total * weights[2]), 1.00, prog_main, bass_type_1, kick_type_1),
-            ("breakdown", max(9.0, target_total * weights[3]), 0.28, prog_alt, bass_type_2, kick_type_2),
-            ("drop2", max(15.0, target_total * weights[4]), 1.00, prog_alt, bass_type_2, kick_type_2),
-            ("outro", max(7.0, target_total * weights[5]), 0.12, prog_main, bass_type_2, kick_type_1),
-        ]
-
-        section_wavs: list[Path] = []
-        for sec_idx, (sec_name, sec_dur, energy, sec_prog, b_t, k_t) in enumerate(sections):
-            s_salt = track_seed + (sec_idx + 1) * 97
-            harm = synth_hypnotic_melody_and_pad(sec_dur, root_midi + 12, sec_prog, base_bpm, hypnosis, energy, s_salt)
+        if snippet_mode:
+            # Короткий отрезок на пару секунд для обсуждения трека в студии
+            snip_dur = float(rng.uniform(4.5, 8.0))
+            s_salt = track_seed + 42
+            harm = synth_hypnotic_melody_and_pad(snip_dur, root_midi + 12, prog_main, base_bpm, hypnosis, 0.85, s_salt)
             drums = synth_section_drums(
-                sec_dur, base_bpm, root_midi, sec_prog, k_t, b_t, drive, crush, stutter, energy, bass_gain, chaos, s_salt, custom_kick_src
+                snip_dur, base_bpm, root_midi, prog_main, kick_type_1, bass_type_1, drive, crush, stutter, 0.85, bass_gain, chaos, s_salt, custom_kick_src
             )
-            mix_arr = harm * 0.72 + drums * (1.05 if energy > 0.3 else 0.48)
-
-            # Взрывы на входе в дропы и в кульминации
-            if sec_name in ("drop1", "drop2"):
-                boom_len = min(len(mix_arr), int(SAMPLE_RATE * 1.1))
-                boom = make_explosion_burst(boom_len / SAMPLE_RATE, s_salt + 777)
-                mix_arr[:boom_len] = np.tanh(mix_arr[:boom_len] * 0.6 + boom * 0.95)
-                mid_pos = len(mix_arr) // 2
-                mid_len = min(len(mix_arr) - mid_pos, int(SAMPLE_RATE * 0.75))
-                if mid_len > 0:
-                    boom2 = make_explosion_burst(mid_len / SAMPLE_RATE, s_salt + 888)
-                    mix_arr[mid_pos : mid_pos + mid_len] = np.tanh(
-                        mix_arr[mid_pos : mid_pos + mid_len] * 0.7 + boom2 * 0.8
-                    )
-
-            if sec_name == "outro":
-                fade_len = min(len(mix_arr), int(SAMPLE_RATE * min(4.0, sec_dur * 0.6)))
-                if fade_len > 0:
-                    mix_arr[-fade_len:] *= np.linspace(1.0, 0.02, fade_len)
-
-            if sec_name in ("build", "breakdown") and sec_dur > 1.5:
-                r_dur = min(2.0, sec_dur * 0.35)
-                r_samples = int(SAMPLE_RATE * r_dur)
-                rt = np.linspace(0, r_dur, r_samples, endpoint=False)
-                rfreq = 110.0 * (2.8 ** (rt / max(0.1, r_dur)))
-                r_sig = lowpass(np.sin(2 * np.pi * np.cumsum(rfreq) / SAMPLE_RATE) * 0.55, 10) * ((rt / r_dur) ** 2.2)
-                mix_arr[-r_samples:] += r_sig * 0.75
-
-            if all_sources and energy > 0.15:
+            mix_arr = harm * 0.72 + drums * 0.88
+            if all_sources:
                 src_arr = load_wav_mono(all_sources[int(rng.integers(0, len(all_sources)))])
                 if len(src_arr) > 400:
-                    num_chops = int(rng.integers(3, 8 if energy > 0.7 else 5))
+                    c_len = min(len(mix_arr) // 2, int(SAMPLE_RATE * 1.1))
+                    chop = src_arr[:c_len]
+                    pos = int(rng.integers(0, max(1, len(mix_arr) - len(chop))))
+                    mix_arr[pos : pos + len(chop)] += chop * 0.85
+            master_wav = tdir / "snip.wav"
+            save_wav(master_wav, np.clip(mix_arr, -0.92, 0.92))
+        else:
+            # Полноценный трек 1:05 - 2:50 (65 - 170 сек)
+            target_total = float(rng.uniform(65.0, 170.0))
+            weights = [0.14, 0.14, 0.25, 0.15, 0.22, 0.10]
+            sections = [
+                ("intro", max(9.0, target_total * weights[0]), 0.20, prog_main, bass_type_1, kick_type_1),
+                ("build", max(9.0, target_total * weights[1]), 0.52, prog_main, bass_type_1, kick_type_1),
+                ("drop1", max(15.0, target_total * weights[2]), 1.00, prog_main, bass_type_1, kick_type_1),
+                ("breakdown", max(9.0, target_total * weights[3]), 0.25, prog_alt, bass_type_2, kick_type_2),
+                ("drop2", max(15.0, target_total * weights[4]), 1.00, prog_alt, bass_type_2, kick_type_2),
+                ("outro", max(7.0, target_total * weights[5]), 0.12, prog_main, bass_type_2, kick_type_1),
+            ]
+
+            section_wavs: list[Path] = []
+            for sec_idx, (sec_name, sec_dur, energy, sec_prog, b_t, k_t) in enumerate(sections):
+                s_salt = track_seed + (sec_idx + 1) * 97
+                harm = synth_hypnotic_melody_and_pad(sec_dur, root_midi + 12, sec_prog, base_bpm, hypnosis, energy, s_salt)
+                drums = synth_section_drums(
+                    sec_dur, base_bpm, root_midi, sec_prog, k_t, b_t, drive, crush, stutter, energy, bass_gain, chaos, s_salt, custom_kick_src
+                )
+                mix_arr = harm * 0.72 + drums * (0.92 if energy > 0.3 else 0.45)
+
+                if sec_name in ("drop1", "drop2"):
+                    boom_len = min(len(mix_arr), int(SAMPLE_RATE * 0.9))
+                    boom = make_explosion_burst(boom_len / SAMPLE_RATE, s_salt + 777)
+                    mix_arr[:boom_len] = np.clip(mix_arr[:boom_len] * 0.65 + boom * 0.75, -0.92, 0.92)
+
+                if sec_name == "outro":
+                    fade_len = min(len(mix_arr), int(SAMPLE_RATE * min(4.5, sec_dur * 0.65)))
+                    if fade_len > 0:
+                        mix_arr[-fade_len:] *= np.linspace(1.0, 0.02, fade_len)
+
+                if sec_name in ("build", "breakdown") and sec_dur > 1.5:
+                    r_dur = min(2.0, sec_dur * 0.35)
+                    r_samples = int(SAMPLE_RATE * r_dur)
+                    rt = np.linspace(0, r_dur, r_samples, endpoint=False)
+                    rfreq = 105.0 * (2.6 ** (rt / max(0.1, r_dur)))
+                    r_sig = lowpass(np.sin(2 * np.pi * np.cumsum(rfreq) / SAMPLE_RATE) * 0.45, 12) * ((rt / r_dur) ** 2.0)
+                    mix_arr[-r_samples:] += r_sig * 0.65
+
+                # Частое использование семплов (своих, чужих, из ассоциаций и из сети)
+                if all_sources and energy > 0.12:
+                    num_chops = int(rng.integers(5, 12 if energy > 0.7 else 7))
                     for _ in range(num_chops):
-                        c_len = int(SAMPLE_RATE * float(rng.uniform(0.25, 1.0)))
+                        src_arr = load_wav_mono(all_sources[int(rng.integers(0, len(all_sources)))])
+                        if len(src_arr) < 400:
+                            continue
+                        c_len = int(SAMPLE_RATE * float(rng.uniform(0.3, 1.35)))
                         start_s = int(rng.integers(0, max(1, len(src_arr) - c_len)))
                         chop = src_arr[start_s : start_s + c_len]
                         if len(chop) < 100:
                             continue
-                        pitch = float(rng.choice([0.75, 0.88, 1.0, 1.22, 1.45]))
+                        pitch = float(rng.choice([0.78, 0.92, 1.0, 1.15, 1.35]))
                         t_old = np.linspace(0, 1, len(chop))
                         t_new = np.linspace(0, 1, max(50, int(len(chop) / pitch)))
                         chop_p = np.interp(t_new, t_old, chop)
-                        if energy > 0.6 and rng.random() < 0.38:
+                        if energy > 0.6 and rng.random() < 0.25:
                             chop_p = chop_p[::-1]
                         pos = int(rng.integers(0, max(1, len(mix_arr) - len(chop_p))))
                         end_p = min(len(mix_arr), pos + len(chop_p))
-                        mix_arr[pos:end_p] += chop_p[: end_p - pos] * float(rng.uniform(0.55, 0.95))
+                        mix_arr[pos:end_p] += chop_p[: end_p - pos] * float(rng.uniform(0.55, 0.92))
 
-            sec_wav = tdir / f"sec_{sec_idx}.wav"
-            save_wav(sec_wav, mix_arr)
-            section_wavs.append(sec_wav)
+                sec_wav = tdir / f"sec_{sec_idx}.wav"
+                save_wav(sec_wav, mix_arr)
+                section_wavs.append(sec_wav)
 
-        full_raw = tdir / "full_raw.wav"
-        safe_concat_wavs(section_wavs, full_raw)
+            full_raw = tdir / "full_raw.wav"
+            safe_concat_wavs(section_wavs, full_raw)
 
-        # Войстег в самом начале (0.15с)
-        tags_list = list_user_voicetags(user_id)
-        active_tag = cfg["active_tag"]
-        if tags_list and active_tag is not None and 1 <= active_tag <= len(tags_list):
-            tag_src = tags_list[active_tag - 1]
-            tag_wav = tdir / "voicetag_start.wav"
-            tagged_full = tdir / "tagged_full.wav"
+            # Войстег в самом начале (0.15с)
+            tags_list = list_user_voicetags(user_id)
+            active_tag = cfg["active_tag"]
+            if tags_list and active_tag is not None and 1 <= active_tag <= len(tags_list):
+                tag_src = tags_list[active_tag - 1]
+                tag_wav = tdir / "voicetag_start.wav"
+                tagged_full = tdir / "tagged_full.wav"
+                try:
+                    fx_chain = cfg["tag_fx"] or ["radio", "echo", "pitchup"]
+                    await asyncio.to_thread(process_voicetag_file, tag_src, fx_chain, tag_wav)
+                    await asyncio.to_thread(
+                        run_ff,
+                        [
+                            "-i", str(full_raw),
+                            "-i", str(tag_wav),
+                            "-filter_complex",
+                            "[1:a]adelay=150|150,volume=2.2[vt];[0:a][vt]amix=inputs=2:duration=first:normalize=0",
+                            str(tagged_full),
+                        ],
+                    )
+                    if tagged_full.exists() and tagged_full.stat().st_size > 10000:
+                        full_raw = tagged_full
+                except Exception:
+                    pass
+
+            master_wav = tdir / "master.wav"
             try:
-                fx_chain = cfg["tag_fx"] or ["radio", "echo", "pitchup"]
-                await asyncio.to_thread(process_voicetag_file, tag_src, fx_chain, tag_wav)
                 await asyncio.to_thread(
                     run_ff,
-                    [
-                        "-i", str(full_raw),
-                        "-i", str(tag_wav),
-                        "-filter_complex",
-                        "[1:a]adelay=150|150,volume=2.2[vt];[0:a][vt]amix=inputs=2:duration=first:normalize=0",
-                        str(tagged_full),
-                    ],
+                    ["-i", str(full_raw), "-af", "alimiter=limit=0.95", str(master_wav)],
                 )
-                if tagged_full.exists() and tagged_full.stat().st_size > 10000:
-                    full_raw = tagged_full
             except Exception:
-                pass
+                shutil.copy2(full_raw, master_wav)
 
-        master_wav = tdir / "master.wav"
-        try:
-            await asyncio.to_thread(
-                run_ff,
-                [
-                    "-i", str(full_raw),
-                    "-af", "alimiter=limit=0.95",
-                    str(master_wav),
-                ],
-            )
-        except Exception:
-            shutil.copy2(full_raw, master_wav)
+            raw_arr = load_wav_mono(master_wav)
+            min_samples = SAMPLE_RATE * 65
+            if len(raw_arr) < min_samples and len(raw_arr) > 0:
+                reps = int(np.ceil(min_samples / len(raw_arr)))
+                raw_arr = np.tile(raw_arr, reps)[: int(SAMPLE_RATE * target_total)]
+                save_wav(master_wav, raw_arr)
 
-        raw_arr = load_wav_mono(master_wav)
-        min_samples = SAMPLE_RATE * 65
-        if len(raw_arr) < min_samples and len(raw_arr) > 0:
-            reps = int(np.ceil(min_samples / len(raw_arr)))
-            raw_arr = np.tile(raw_arr, reps)[: int(SAMPLE_RATE * target_total)]
-            save_wav(master_wav, raw_arr)
-
-        last_master = USER_LAST_TRACK / f"{user_id}_last.wav"
-        shutil.copy2(master_wav, last_master)
+            last_master = USER_LAST_TRACK / f"{user_id}_last.wav"
+            shutil.copy2(master_wav, last_master)
 
         meta_args: list[str] = []
         if meta_title:
@@ -1047,14 +1073,20 @@ async def build_composition(
         if meta_artist:
             meta_args.extend(["-metadata", f"artist={meta_artist}"])
 
+        # Прикрепляем обложку в MP3 максимально совместимым способом (в начало входных файлов и кодек mjpeg)
         cover_args: list[str] = []
+        map_args: list[str] = []
         if not as_voice and cover_path and cover_path.exists():
-            cover_args = ["-i", str(cover_path), "-map", "0:a", "-map", "1:v", "-c:v", "mjpeg", "-disposition:v:0", "attached_pic"]
+            cover_args = ["-i", str(cover_path)]
+            map_args = ["-map", "0:a", "-map", "1:v", "-c:v", "mjpeg", "-id3v2_version", "3", "-metadata:s:v", "title=Album cover", "-metadata:s:v", "comment=Cover (front)", "-disposition:v:0", "attached_pic"]
 
         if as_voice:
             await asyncio.to_thread(run_ff, ["-i", str(master_wav), *meta_args, "-c:a", "libopus", "-b:a", "128k", str(out_path)])
         else:
-            await asyncio.to_thread(run_ff, ["-i", str(master_wav), *cover_args, *meta_args, "-c:a", "libmp3lame", "-q:a", "2", str(out_path)])
+            await asyncio.to_thread(
+                run_ff,
+                ["-i", str(master_wav), *cover_args, *map_args, *meta_args, "-c:a", "libmp3lame", "-q:a", "2", str(out_path)],
+            )
 
         actual_arr = load_wav_mono(master_wav)
         actual_sec = len(actual_arr) / SAMPLE_RATE
@@ -1123,18 +1155,66 @@ async def cmd_start(msg: Message) -> None:
     cfg = get_user_cfg(uid)
     prof = load_json_file(REF_PROFILE_FILE, {})
     cov = "есть" if get_user_cover_path(uid) else "нет"
+    assoc_cnt = len(cfg.get("assoc_library", []))
     await msg.answer(
-        f"Семплов: {len(list_user_samples(uid))} | Войстегов: {len(list_user_voicetags(uid))} | Референсов: {prof.get('count', len(list_ref_tracks()))} | Обложка: {cov}\n"
+        f"Семплов: {len(list_user_samples(uid))} | Ассоц-библиотека: {assoc_cnt} | Войстегов: {len(list_user_voicetags(uid))} | Референсов: {prof.get('count', len(list_ref_tracks()))} | Обложка: {cov}\n"
         f"Бас: {cfg['bass_db']:+.1f} dB | Хаос: {cfg['chaos']:.1f} | Войстег-FX: {', '.join(cfg['tag_fx'])}\n\n"
-        "• Брейккор / гиперпоп / гипнотик с взрывами, сбивками и ассоциациями (1:05–1:55)\n"
-        "• Стили и ассоциации: `breakcore`, `hyperpop`, `hypnotic`, `devi`, `jane`, `blackdresses`, `aphex`, `гипноз`, `истерика`, `абсурд`, `ломка`, `стекло`, `кислота`, `паника`\n"
-        "• Звук из сети по приписке: `net:male groan`, `net:weird laugh`, `net:modular synth`\n"
-        "• `/track [теги]` — собрать трек (допиши `mp3` для отправки файлом MP3)\n"
-        "• `/studio` или `/discuss` — обсудить и доработать трек (`/done` — выйти и собрать, `/resetstudio` — очистить)\n"
+        "• Стили: `devi` (в духе Devi McCallion), `jane`, `blackdresses`, `aphex`, `hypnotic`, `ayesha` + ассоциации (`гипноз`, `истерика`, `абсурд`, `нежность`, `тоска`, `экстаз`)\n"
+        "• `/assoc <ассоциация>` — отдельный режим: подбирает звуки по ассоциации (включая `mans orgasm`) и сохраняет в библиотеку с тегами\n"
+        "• `/track [теги]` — собрать трек 1:05–2:50 (допиши `mp3` для MP3)\n"
+        "• `/studio` или `/discuss` — живое обсуждение: бот кидает пробные отрезки на пару секунд и ведёт беседу (`/done` — собрать полный трек, `/resetstudio` — очистить)\n"
         "• `/saytag <голос> <текст>` — озвучить войстег ИИ-голосом (`cold`, `witch`, `cyber`, `deep`, `hyper`, `whisper`)\n"
-        "• `/voicetag` и `/tagfx <эффекты>` — редактор войстегов (звучит громко в самом начале)\n"
-        "• `/tomp3` или `/mp3meta Название | Исполнитель` — скачать MP3 (с тегами и обложкой; фото в чат ставит обложку)"
+        "• `/voicetag` и `/tagfx <эффекты>` — редактор войстегов (звучит в самом начале)\n"
+        "• `/tomp3` или `/mp3meta Название | Исполнитель` — скачать MP3 с тегами и вшитой обложкой (отправь фото в чат, чтобы задать обложку)"
     )
+
+
+@dp.message(Command("assoc"))
+async def cmd_assoc(msg: Message) -> None:
+    """Отдельный режим: подбирает звуки по ассоциации и сохраняет в ассоциативную библиотеку с тегами."""
+    uid = msg.from_user.id
+    raw = (msg.text or "").split(maxsplit=1)
+    assoc_word = raw[1].strip().lower() if len(raw) > 1 and raw[1].strip() else random.choice(list(ASSOCIATIONS.keys()))
+
+    _, assoc_q = expand_presets_and_queries([assoc_word])
+    search_queries = list(dict.fromkeys(assoc_q + ["mans orgasm", "male groan"]))
+    wait = await msg.answer(f"Подбираю звуки по ассоциации «{assoc_word}» и сохраняю в ассоциативную библиотеку...")
+
+    saved_items: list[dict] = []
+    assoc_dir = get_user_dir(uid) / "assoc_lib"
+    assoc_dir.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.TemporaryDirectory() as tmp:
+        tdir = Path(tmp)
+        for idx, q in enumerate(search_queries[:3]):
+            raw_bin = tdir / f"a_{idx}.bin"
+            if await scrape_web_audio(q, raw_bin):
+                wav_p = assoc_dir / f"assoc_{sanitize_filename(assoc_word, 'tag')}_{idx}_{random.randint(10, 99)}.wav"
+                if await asyncio.to_thread(normalize_to_mono_wav, raw_bin, wav_p, 5.0):
+                    saved_items.append({"assoc": assoc_word, "query": q, "file": str(wav_p)})
+
+        try:
+            await wait.delete()
+        except Exception:
+            pass
+
+        if not saved_items:
+            await msg.answer(f"Не удалось скачать звуки для «{assoc_word}», попробуй ещё раз.")
+            return
+
+        cfg = get_user_cfg(uid)
+        lib = list(cfg.get("assoc_library", []))
+        lib.extend(saved_items)
+        update_user_cfg(uid, assoc_library=lib[-40:])
+
+        preview_wav = Path(saved_items[0]["file"])
+        preview_ogg = tdir / "prev_assoc.ogg"
+        await asyncio.to_thread(run_ff, ["-i", str(preview_wav), "-c:a", "libopus", "-b:a", "128k", str(preview_ogg)])
+        tags_str = ", ".join(x["query"] for x in saved_items)
+        await msg.answer_voice(
+            FSInputFile(preview_ogg),
+            caption=f"Сохранено в ассоц-библиотеку ({len(lib)} всего) по «{assoc_word}» | теги: {tags_str}",
+        )
 
 
 @dp.message(Command("studio", "discuss"))
@@ -1145,13 +1225,13 @@ async def cmd_studio(msg: Message) -> None:
     if new_state:
         update_user_cfg(uid, studio_active=True)
         await msg.answer(
-            "Режим обсуждения/студии ВКЛЮЧЁН.\n"
-            "Опиши, что хочешь услышать, какие басы/бочки/мелодии или стили добавить, и используй `net:<запрос>` для подгрузки звуков из интернета.\n"
-            "Когда закончишь — напиши `/done` или отправь команду генерации."
+            "Режим живого обсуждения ВКЛЮЧЁН.\n"
+            "Пиши, какой хочешь звук, настроение, ассоциации или `net:<запрос>` — я буду отвечать, кидать пробные отрезки на пару секунд и подстраивать задумку.\n"
+            "Когда всё обсудим — напиши `/done`, и я соберу полный трек от 1:05 до 2:50."
         )
     else:
         update_user_cfg(uid, studio_active=False)
-        await msg.answer("Режим обсуждения выключен. Правки сохранены для следующей генерации.")
+        await msg.answer("Обсуждение поставлено на паузу. Напиши `/done`, чтобы собрать трек из всей беседы.")
 
 
 @dp.message(Command("done"))
@@ -1159,14 +1239,14 @@ async def cmd_done_studio(msg: Message) -> None:
     uid = msg.from_user.id
     cfg = get_user_cfg(uid)
     update_user_cfg(uid, studio_active=False)
-    prompt = " ".join(cfg["studio_notes"]) if cfg["studio_notes"] else "breakcore hyperpop hypnotic"
+    prompt = " ".join(cfg["studio_notes"]) if cfg["studio_notes"] else "devi jane hypnotic mans orgasm"
     await generate_and_reply(msg, prompt, as_voice=True, full_song=True, user_id=uid)
 
 
 @dp.message(Command("resetstudio"))
 async def cmd_reset_studio(msg: Message) -> None:
     update_user_cfg(msg.from_user.id, studio_notes=[], studio_net_queries=[], studio_active=False)
-    await msg.answer("История обсуждения трека очищена.")
+    await msg.answer("История обсуждения очищена.")
 
 
 @dp.message(Command("saytag"))
@@ -1229,7 +1309,7 @@ async def cmd_learnrefs(msg: Message) -> None:
                 f"Профиль обновлён по {prof['count']} референсам:\n"
                 f"• Ориентир BPM: ~{prof['avg_bpm']}\n"
                 f"• Глубокий низ: {'да' if prof['sub_heavy'] else 'нет'}\n"
-                f"• Динамика/агрессия: {'да' if prof['aggressive'] else 'нет'}"
+                f"• Агрессивность: {'да' if prof['aggressive'] else 'нет'}"
             )
     finally:
         try:
@@ -1241,7 +1321,7 @@ async def cmd_learnrefs(msg: Message) -> None:
 @dp.message(Command("find", "searchsound"))
 async def cmd_find_sound(msg: Message) -> None:
     parts = (msg.text or "").split(maxsplit=1)
-    query = parts[1].strip() if len(parts) > 1 else random.choice(ABSURD_POOL)
+    query = parts[1].strip() if len(parts) > 1 else "mans orgasm"
     wait = await msg.answer(f"Ищу в сети звуки по запросу «{query}»...")
 
     with tempfile.TemporaryDirectory() as tmp:
@@ -1252,7 +1332,7 @@ async def cmd_find_sound(msg: Message) -> None:
         except Exception:
             pass
         if not ok:
-            await msg.answer(f"По запросу «{query}» ничего не нашлось, попробуй другой тег (например: `male groan`, `moan`, `modular synth`).")
+            await msg.answer(f"По запросу «{query}» ничего не нашлось, попробуй другой тег (например: `mans orgasm`, `male groan`, `moan`).")
             return
 
         mp3_out = Path(tmp) / f"{sanitize_filename(query, 'sound')}.mp3"
@@ -1348,7 +1428,7 @@ async def cb_select_random(cb: CallbackQuery) -> None:
 @dp.callback_query(F.data == "gen_now")
 async def cb_gen_now(cb: CallbackQuery) -> None:
     await cb.answer("Генерирую...")
-    await generate_and_reply(cb.message, "breakcore hyperpop hypnotic", as_voice=True, full_song=True, user_id=cb.from_user.id)
+    await generate_and_reply(cb.message, "devi jane hypnotic mans orgasm", as_voice=True, full_song=True, user_id=cb.from_user.id)
 
 
 @dp.callback_query(F.data.startswith("vtag:"))
@@ -1399,7 +1479,7 @@ async def cb_ask_mp3_meta(cb: CallbackQuery) -> None:
     await cb.answer()
     await cb.message.answer(
         "Напиши одним сообщением название трека и группу/исполнителя через `|`\n"
-        "Например: `glass static | breakcore x hyperpop`\n"
+        "Например: `glass static | devi mccallion`\n"
         "(Если хочешь прикрепить обложку — просто отправь фото боту в чат, оно сохранится автоматически)"
     )
 
@@ -1421,13 +1501,23 @@ async def send_cached_mp3(
 
     cover_path = get_user_cover_path(user_id)
     cover_args: list[str] = []
+    map_args: list[str] = []
     if cover_path and cover_path.exists():
-        cover_args = ["-i", str(cover_path), "-map", "0:a", "-map", "1:v", "-c:v", "mjpeg", "-disposition:v:0", "attached_pic"]
+        cover_args = ["-i", str(cover_path)]
+        map_args = [
+            "-map", "0:a",
+            "-map", "1:v",
+            "-c:v", "mjpeg",
+            "-id3v2_version", "3",
+            "-metadata:s:v", "title=Album cover",
+            "-metadata:s:v", "comment=Cover (front)",
+            "-disposition:v:0", "attached_pic",
+        ]
 
     with tempfile.TemporaryDirectory() as tmp:
         mp3_out = Path(tmp) / f"{fname_base}.mp3"
         await asyncio.to_thread(
-            run_ff, ["-i", str(last_wav), *cover_args, *meta_args, "-c:a", "libmp3lame", "-q:a", "2", str(mp3_out)]
+            run_ff, ["-i", str(last_wav), *cover_args, *map_args, *meta_args, "-c:a", "libmp3lame", "-q:a", "2", str(mp3_out)]
         )
         cap_parts = ["Твой трек в MP3"]
         if title:
@@ -1532,7 +1622,7 @@ async def generate_and_reply(
     cfg = get_user_cfg(uid)
     meta = cfg.get("last_meta", {})
 
-    wait = await msg.answer("Собираю брейккор / гиперпоп / гипнотик трек (1:05–1:55) с взрывами...")
+    wait = await msg.answer("Собираю трек (1:05–2:50) с базовым басом, гипнозом и семплами...")
     ext = ".ogg" if as_voice else ".mp3"
     cover_path = get_user_cover_path(uid)
 
@@ -1548,6 +1638,7 @@ async def generate_and_reply(
                 meta_title=meta.get("title"),
                 meta_artist=meta.get("artist"),
                 cover_path=cover_path,
+                snippet_mode=False,
             )
             file_obj = FSInputFile(out)
             if as_voice:
@@ -1610,12 +1701,36 @@ async def cmd_text(msg: Message) -> None:
             q_clean = m_net.replace("_", " ").strip()
             if q_clean and q_clean not in net_q:
                 net_q.append(q_clean)
-        update_user_cfg(uid, studio_notes=notes[-12:], studio_net_queries=net_q[-10:])
-        await msg.answer(
-            f"Записал в обсуждение трека ({len(notes)} правок). "
-            f"Активные сетевые звуки: {', '.join(net_q) if net_q else 'по стилю'}.\n"
-            "Можешь продолжить описание или написать `/done` / `/track` для сборки."
-        )
+        update_user_cfg(uid, studio_notes=notes[-14:], studio_net_queries=net_q[-12:])
+
+        # Активная беседа + пробный отрезок на пару секунд
+        wait = await msg.answer("Принял идею, кручу пробный отрезок...")
+        with tempfile.TemporaryDirectory() as tmp:
+            snip_ogg = Path(tmp) / "snip.ogg"
+            try:
+                info = await build_composition(
+                    uid,
+                    " ".join(notes[-4:]),
+                    snip_ogg,
+                    as_voice=True,
+                    full_song_mode=False,
+                    snippet_mode=True,
+                )
+                reply_lines = [
+                    f"Понял тебя: «{txt}». Я подкрутил вайб ближе к Devi McCallion и гипнозу.",
+                    f"Отрезок: {info}",
+                ]
+                if net_q:
+                    reply_lines.append(f"Подключил из сети: {', '.join(net_q[-3:])}.")
+                reply_lines.append("Как тебе такой кусок? Можем ещё докрутить или написать `/done` для сборки полного трека.")
+                await msg.answer_voice(FSInputFile(snip_ogg), caption="\n".join(reply_lines))
+            except Exception as e:
+                await msg.answer(f"Записал в обсуждение ({len(notes)} правок), но пробный кусок не собрался: {e}")
+            finally:
+                try:
+                    await wait.delete()
+                except Exception:
+                    pass
         return
 
     await generate_and_reply(msg, txt, as_voice=True, full_song=True, user_id=uid)
