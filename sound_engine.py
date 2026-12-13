@@ -1,5 +1,6 @@
 import asyncio
 import random
+import re
 import shutil
 import subprocess
 import tempfile
@@ -9,7 +10,7 @@ import numpy as np
 from gtts import gTTS
 from scipy.signal import butter, sosfilt
 
-from audio_analyzer import analyze_single_audio, learn_from_all_refs, load_wav_mono, normalize_to_mono_wav, save_wav
+from audio_analyzer import analyze_single_audio, load_wav_mono, normalize_to_mono_wav, save_wav
 from config import (
     ABSURD_POOL,
     ARTIST_PRESETS,
@@ -100,7 +101,6 @@ def synth_aggressive_bass(
     bass_gain: float,
     seed_salt: int,
 ) -> np.ndarray:
-    """Жёсткие, рваные и плотные басы в духе Rory in early 20s & Devi McCallion (saw_rip, oct_grind, fm_shred, sub_slam)."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     out = np.zeros(total, dtype=np.float64)
@@ -122,7 +122,6 @@ def synth_aggressive_bass(
         f_end = midi_to_hz(root_midi - 12 + next_chord[0])
 
         if bass_type == "saw_rip":
-            # Резкая пила с модуляцией отсечки и октавным рывком
             steps = 8
             step_n = max(1, n // steps)
             sig = np.zeros(n, dtype=np.float64)
@@ -137,21 +136,20 @@ def synth_aggressive_bass(
                 cut = float(rng.uniform(450, 2600))
                 sig[ss:ee] = lp_filter(np.tanh(saw * 2.8) * env, cut)
         elif bass_type == "oct_grind":
-            # Скользящий октавный бас с резким переходом на следующий аккорд
             glide = 1.0 / (1.0 + np.exp(-22.0 * (t / max(0.1, n / SAMPLE_RATE) - 0.7)))
             freq = f_start + (f_end - f_start) * glide
             phase = 2 * np.pi * np.cumsum(freq) / SAMPLE_RATE
             raw = np.tanh(np.sin(phase) * 3.5) * 0.65 + np.tanh(np.sin(phase * 2.0) * 2.8) * 0.45
             sig = lp_filter(raw, 1800.0)
         elif bass_type == "fm_shred":
-            # Агрессивный FM-синтез с жёстким клипом и чистым саб-слоем
             mod_r = float(rng.choice([1.0, 2.0, 3.0, 4.0]))
-            mod_idx = float(rng.uniform(4.5, 9.0)) * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * float(rng.uniform(1.2, 3.5)) * t)))
+            mod_idx = float(rng.uniform(4.5, 9.0)) * (
+                0.4 + 0.6 * np.abs(np.sin(2 * np.pi * float(rng.uniform(1.2, 3.5)) * t))
+            )
             fm = np.sin(2 * np.pi * f_start * t + np.sin(2 * np.pi * f_start * mod_r * t) * mod_idx)
             sub = np.sin(2 * np.pi * (f_start * 0.5) * t) * 0.55
             sig = lp_filter(np.tanh(fm * 3.0), 2200.0) * 0.75 + sub
-        else:  # sub_slam
-            # Глубокий продавливающий саб с жёсткой атакой
+        else:
             env = np.minimum(1.0, t / 0.008) * np.exp(-t * float(rng.uniform(1.4, 3.2)))
             body = np.sin(2 * np.pi * f_start * t) * 0.85 + np.tanh(np.sin(2 * np.pi * f_start * 2.0 * t) * 2.5) * 0.35
             sig = lp_filter(body * env, 1100.0)
@@ -170,7 +168,6 @@ def make_aggressive_kick(
     seed_salt: int,
     custom_src: Path | None = None,
 ) -> np.ndarray:
-    """Хлесткие и агрессивные бочки (slam_kick, hard_punch, ring_kick) с вплавлением семпла."""
     rng = np.random.default_rng(seed_salt)
     t = np.linspace(0, length_samples / SAMPLE_RATE, length_samples, endpoint=False)
 
@@ -185,7 +182,7 @@ def make_aggressive_kick(
         phase = 2 * np.pi * np.cumsum(sweep) / SAMPLE_RATE
         ring = np.sin(2 * np.pi * float(rng.uniform(420, 880)) * t) * np.exp(-t * 28.0) * 0.35
         kick = lp_filter(np.tanh(np.sin(phase) * (drive * 0.65)) * np.exp(-t * 6.0) + ring, 2600.0)
-    else:  # hard_punch
+    else:
         f_hi = float(rng.uniform(160, 270))
         sweep = sub_hz + (f_hi - sub_hz) * np.exp(-t * 30.0)
         phase = 2 * np.pi * np.cumsum(sweep) / SAMPLE_RATE
@@ -216,7 +213,6 @@ def synth_hypnotic_rory_devi_lead(
     energy: float,
     seed_salt: int,
 ) -> np.ndarray:
-    """Гипнотические переливы + острые/диссонансные лиды в духе Devi McCallion и Rory in early 20s."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     out = np.zeros(total, dtype=np.float64)
@@ -234,17 +230,18 @@ def synth_hypnotic_rory_devi_lead(
         t = np.linspace(0, n / SAMPLE_RATE, n, endpoint=False)
         chord = prog[b % len(prog)]
 
-        # Гипнотический пульсирующий аккорд
         pad = np.zeros(n, dtype=np.float64)
         for idx, interval in enumerate(chord):
             f = midi_to_hz(root_midi + interval)
             lfo = 0.5 + 0.5 * np.sin(2 * np.pi * (0.25 + 0.12 * idx) * t + idx * 1.2)
             detune = 1.0 + (0.008 + 0.006 * aggression) * np.sin(2 * np.pi * 5.0 * t + idx)
-            tone = np.sin(2 * np.pi * f * t) * 0.6 + np.tanh(np.sin(2 * np.pi * f * detune * t) * (1.5 + 1.8 * aggression)) * 0.45
+            tone = (
+                np.sin(2 * np.pi * f * t) * 0.6
+                + np.tanh(np.sin(2 * np.pi * f * detune * t) * (1.5 + 1.8 * aggression)) * 0.45
+            )
             pad += tone * lfo
         pad = lp_filter(pad / max(1, len(chord)), 2400.0 + 1400.0 * energy)
 
-        # Рваный гипнотический мотив
         sub_n = max(1, n // len(motif_steps))
         lead = np.zeros(n, dtype=np.float64)
         for st_idx, m_idx in enumerate(motif_steps):
@@ -255,7 +252,7 @@ def synth_hypnotic_rory_devi_lead(
             tm = np.linspace(0, (me - ms) / SAMPLE_RATE, me - ms, endpoint=False)
             semi = chord[int(m_idx) % len(chord)] + (12 if st_idx % 2 == 1 else 0)
             if aggression > 0.8 and st_idx in (3, 7) and rng.random() < 0.45:
-                semi += 1  # резкий полутон в духе noise / hyper-aggr
+                semi += 1
             freq = midi_to_hz(root_midi + semi)
             vib = 1.0 + 0.007 * np.sin(2 * np.pi * 6.5 * tm)
             wave_l = np.sin(2 * np.pi * freq * vib * tm) * 0.55 + np.tanh(np.sin(2 * np.pi * freq * 2.0 * tm) * 2.6) * 0.45
@@ -288,7 +285,6 @@ def synth_aggressive_drums(
     seed_salt: int,
     custom_kick_src: Path | None = None,
 ) -> np.ndarray:
-    """Жёсткие ударные + перегруженный бас с резкими снейрами, металлическими ударами и сбивками."""
     rng = np.random.default_rng(seed_salt)
     total = int(SAMPLE_RATE * duration)
     bass_part = synth_aggressive_bass(duration, root_midi, prog, bpm, bass_type, bass_gain, seed_salt + 11)
@@ -350,7 +346,6 @@ def synth_aggressive_drums(
             hat = hp_filter(rng.uniform(-1.0, 1.0, size=h_len), 3200.0) * np.exp(-th * 45.0)
             drums[s : s + h_len] += hat * 0.24 * energy
 
-        # Резкие сбивки и микро-реверсы на концовках тактов
         if energy > 0.55 and i > 3 and (step_in_bar >= 10 or rng.random() < 0.3 * chaos) and rng.random() < min(0.98, stutter * chaos):
             prev = drums[max(0, s - step_n * 2) : s]
             if len(prev) > 12:
@@ -366,7 +361,6 @@ def synth_aggressive_drums(
 
 
 def make_explosion_burst(duration: float, seed_salt: int) -> np.ndarray:
-    """Жёсткий взрыв на стыке дропов: саб-удар, шум и металлический звон."""
     rng = np.random.default_rng(seed_salt)
     total = max(1, int(SAMPLE_RATE * duration))
     t = np.linspace(0, duration, total, endpoint=False)
@@ -385,7 +379,6 @@ def apply_rhythmic_samples(
     chaos: float,
     rng: np.random.Generator,
 ) -> np.ndarray:
-    """Встраивает семплы по сетке долей/шагов с огибающей, питчем и реверсом — без хаотичной каши."""
     if not sources or energy <= 0.12 or len(mix_arr) < SAMPLE_RATE:
         return mix_arr
 
@@ -400,13 +393,11 @@ def apply_rhythmic_samples(
         if len(src_arr) < 400:
             continue
 
-        # Длина привязана к долям бита (0.25, 0.5 или 1.0 доля)
         mult = float(rng.choice([0.25, 0.5, 1.0]))
         c_len = max(200, min(len(src_arr), int(beat_samples * mult)))
         start_s = int(rng.integers(0, max(1, len(src_arr) - c_len)))
         chop = src_arr[start_s : start_s + c_len].copy()
 
-        # Плавная короткая атака/спад, чтобы не щёлкало
         fade_n = min(len(chop) // 4, int(SAMPLE_RATE * 0.015))
         if fade_n > 1:
             chop[:fade_n] *= np.linspace(0.0, 1.0, fade_n)
@@ -730,7 +721,6 @@ async def build_composition(
             full_raw = tdir / "full_raw.wav"
             safe_concat_wavs(section_wavs, full_raw)
 
-            # Войстег в самом начале (0.12с) — громко и читаемо
             tags_list = list_user_voicetags(user_id)
             active_tag = cfg["active_tag"]
             if tags_list and active_tag is not None and 1 <= active_tag <= len(tags_list):
